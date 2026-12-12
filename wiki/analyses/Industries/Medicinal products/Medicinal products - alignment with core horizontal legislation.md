@@ -1,0 +1,79 @@
+---
+type: analysis
+title: Medicinal products - alignment with core horizontal legislation
+status: guidance
+jurisdiction: EU
+reference: n/a
+effective_date: n/a
+last_verified: 2026-12-12
+sources: [[Medicinal Products Directive 2001 83 - summary]], [[CLP – Reg. (EC) 12722008 - summary]], [[REACH – Reg. (EC) 19072006 - summary]], [[Biocidal Products Reg. 528 2012 - summary]], [[General Product Safety Regulation (EU) 2023 988 - summary]], [[Regulation (EC) No 273 2004 - summary]], [[Decision 2000 532 EC - summary]], [[Medical Devices Reg. 2017 745 - summary]], [[Cosmetic Products Reg. 1223 2009 - summary]], [[Urban Wastewater Treatment Directive (recast) 2024 3019 - summary]], [[Drinking Water Directive 2020 2184 - summary]], [[EU Ecolabel criteria for absorbent hygiene products and for reusable menstrual cups - summary]], [[EU Ecolabel criteria for cosmetic products and animal care products - summary]], [[EU Ecolabel criteria for hard surface cleaning products - summary]]
+tags: [industry, medicinal-products, pharmaceuticals, borderline, clp, reach, bpr, epr, alignment]
+---
+
+# Medicinal products - alignment with core horizontal legislation
+
+> **Key takeaways**
+> *What this page is for: to show where medicines law replaces the core chemical laws, where both apply, and how the borderline with biocides, cosmetics and medical devices is drawn in the raw texts.*
+> - **Status:** Medicinal products are mostly **excluded** from the core laws - written on the core side (CLP Art. 1(5)(a), REACH Art. 2(5)-(6), BPR Art. 2(2)(c), GPSR Art. 2(2)) - while 2001/83/EC itself cites none of them.
+> - **Impact on our products, labels or dossiers:** If a hygiene product becomes a medicinal product through its claims, our CLP label, SDS route and BPR authorisation fall away and are replaced by a marketing authorisation, GMP and pharmacovigilance.
+> - **Deadlines:** UWWTD EPR for human medicinal products by 31 December 2028 (exemption criteria by 31 December 2027).
+> - **Link to core law:** The UWWTD uses REACH and CLP concepts for micropollutants and EPR fees and borrows the scope of 2001/83/EC; the List of Waste has specific codes for medicines.
+> - **Open risk:** The raw 2001 text lacks the later borderline rule (Art. 2(2)) to which the MDR refers; antiseptic and hand-hygiene borderlines cannot be resolved from the raw data alone.
+
+## Summary: how the sector law relates to the core laws
+Directive 2001/83/EC is a complete product regime - definition, authorisation, manufacture, labelling, distribution, advertising and pharmacovigilance - that does not refer to REACH, CLP or the BPR (Source: [[Medicinal Products Directive 2001 83 - summary]], Art. 1-130, PDF p. 5-34). The relationship is set **from the core side**: CLP excludes finished medicinal products, REACH lifts registration, evaluation, authorisation and restriction titles for substance use in medicinal products and the SDS for finished ones, the BPR excludes biocidal products within the scope of 2001/83/EC unless used for other purposes, and the GPSR excludes medicinal products (Source: [[CLP – Reg. (EC) 12722008 - summary]], Art. 1(5), PDF p. 8; [[REACH – Reg. (EC) 19072006 - summary]], Art. 2(5)-(6), PDF p. 49-53; [[Biocidal Products Reg. 528 2012 - summary]], Art. 2(2), PDF p. 8; [[General Product Safety Regulation (EU) 2023 988 - summary]], Art. 2(2), PDF p. 19). Newer sector laws **build on** the 2001/83/EC scope: the UWWTD EPR (Annex III), the DWD exclusion of medicinal waters (Art. 3(1)(b)) and the MDR borderline (Art. 1(6)(b)).
+
+## Alignment map
+
+| Core law | Relationship | How the sector law uses or interprets it | Sector-law article | Practical consequence |
+|---|---|---|---|---|
+| [[CLP Regulation (EC) No 1272-2008]] | Excluded from core law | CLP does not apply to medicinal products as defined in 2001/83/EC in the finished state for the final user (Source: [[CLP – Reg. (EC) 12722008 - summary]], Art. 1(5)(a), PDF p. 8) | Art. 54-59 (own labelling) | No CLP pictograms on the finished medicine; the 2001/83/EC label and leaflet apply instead |
+| CLP Art. 35(2) (packaging) | Parallel | Hazardous mixtures for the general public must not have a presentation or design "used for foodstuff or animal feeding stuff or medicinal or cosmetic products, which would mislead consumers" (Source: [[CLP – Reg. (EC) 12722008 - summary]], Art. 35, PDF p. 20) | Art. 90(g) (mirror rule for adverts) | Cleaning products must not look like medicines; medicines must not be advertised as consumer products |
+| [[REACH Regulation (EC) No 1907-2006]] | Excluded from core law (partly) | Titles II, V, VI, VII do not apply to the extent a substance is used in medicinal products; Title IV (SDS) not for finished medicinal products for the final user (Source: [[REACH – Reg. (EC) 19072006 - summary]], Art. 2(5)-(6), PDF p. 49-53) | Art. 8(3), Annex I (own quality data) | A substance also sold for cleaning uses stays fully under REACH for those uses (interpretation) |
+| [[Biocidal Products Regulation (EU) No 528-2012]] | Excluded from core law (with carve-back) | BPR does not apply to biocidal products within the scope of 2001/83/EC unless used for purposes not covered there; skin disinfection is PT 1 "for the primary purpose of disinfecting the skin or scalp" (Source: [[Biocidal Products Reg. 528 2012 - summary]], Art. 2(2)(c), Annex V, PDF p. 8, 105) | Art. 1(2) (definition decides) | A hand or skin disinfectant is either a medicinal product or a PT 1 biocide, depending on presentation and purpose (interpretation) |
+| [[General Product Safety Regulation (EU) 2023-988]] | Excluded from core law | Medicinal products excluded (Source: [[General Product Safety Regulation (EU) 2023 988 - summary]], Art. 2(2), PDF p. 19) | Art. 116-117 (own suspension/withdrawal) | Safety and recalls run under medicines law |
+| [[Drug Precursors Regulations (EC) No 273-2004 and 111-2005]] | Excluded from core law | "Scheduled substances" exclude medicinal products (Source: [[Regulation (EC) No 273 2004 - summary]], Art. 2(a), PDF p. 3) | - | Precursor controls stop at the authorised medicine |
+| [[List of Waste Decision 2000-532-EC]] / [[Waste Framework Directive 2008-98-EC]] | Parallel | Codes 18 01 08* / 18 02 07* cytotoxic and cytostatic medicines; 18 01 09 / 18 02 08 other medicines (Source: [[Decision 2000 532 EC - summary]], chapter 18, PDF p. 20) | Art. 8(3)(g), SPC point 6.5 (disposal precautions) | Disposal information in the dossier and waste classification run side by side |
+| Worker protection (CAD, CMRD) | - | Not referenced in 2001/83/EC; no medicinal-product rule found in the raw CMRD/CAD texts | - | Apply in pharma plants by their own scope (interpretation) |
+| [[Urban Wastewater Treatment Directive (EU) 2024-3019]] (sector, uses REACH/CLP) | Builds on (scope by reference) | EPR covers "medicinal products for human use falling within the scope of Directive 2001/83/EC"; micropollutant = REACH substance hazardous under CLP Annex I Parts 3-4; fees by quantity and hazardousness; 10 of the 12 Table 3 indicators are pharmaceuticals (Source: [[Urban Wastewater Treatment Directive (recast) 2024 3019 - summary]], Art. 2(17), 9, Annex I Table 3, Annex III, PDF p. 16, 25-27, 49, 52) | Art. 8(3)(g) (environmental risk in dossier) | CLP hazard data on APIs matter again at end of life, although CLP does not apply to the finished medicine (interpretation) |
+| [[Drinking Water Directive (EU) 2020-2184]] | Excluded (DWD side) / Parallel | Waters that are medicinal products are excluded; pharmaceuticals are watch-list candidates; Commission report on pharmaceuticals by 12 January 2029 (Source: [[Drinking Water Directive 2020 2184 - summary]], Art. 3(1)(b), 13(8), 19(3), PDF p. 15, 26, 31) | - | See [[Drinking water and water treatment - start here]] |
+| [[Medical Devices Regulation (EU) 2017-745]] | Lex specialis (borderline by mode of action) | MDR excludes medicinal products; "particular account shall be taken of the principal mode of action"; devices with ancillary medicinal substances stay devices (Source: [[Medical Devices Reg. 2017 745 - summary]], Art. 1(6)(b), 1(8), PDF p. 14) | Art. 1(2) | Instrument disinfectants are devices (MDR Rule 16), not medicines (see [[Medical devices - start here]]) |
+| [[Cosmetic Products Regulation (EC) No 1223-2009]] | Excluded (cosmetics side) | Cosmetics Regulation "relates only to cosmetic products and not to medicinal products, medical devices or biocidal products" (Source: [[Cosmetic Products Reg. 1223 2009 - summary]], recital (6), PDF p. 1) | Art. 90(g) | Hand creams and soaps stay cosmetics only without medicinal presentation (interpretation) |
+| EU Ecolabel (voluntary core part) | - (no product group) | No criteria for medicinal products; AHP Decision excludes medical devices; animal care products exclude disinfecting/anti-bacterial products; hard surface cleaners may not claim disinfecting effects (Source: [[EU Ecolabel criteria for absorbent hygiene products and for reusable menstrual cups - summary]], recital (7), PDF p. 2; [[EU Ecolabel criteria for cosmetic products and animal care products - summary]], Art. 2, PDF p. 2; [[EU Ecolabel criteria for hard surface cleaning products - summary]], Crit. 4(e)) | - | See EU Ecolabel relationship below |
+
+## Interpretation insights
+1. **The definition is the switch.** Art. 1(2) has a presentation limb ("presented for treating or preventing disease") and a function limb (diagnosis; restoring, correcting or modifying physiological functions) (Source: [[Medicinal Products Directive 2001 83 - summary]], Art. 1(2), PDF p. 5). A claim such as "prevents infection" on a skin product points to the presentation limb even if the composition is the same as a PT 1 biocide (interpretation).
+2. **Exclusions are written in the core laws, not in 2001/83/EC.** Every core exclusion (CLP, REACH, BPR, GPSR, drug precursors) is defined by reference to 2001/83/EC; if a product falls outside the definition, all core laws apply again in full (interpretation of the sources in the alignment map).
+3. **Same substance, two regimes.** REACH lifts its titles only "to the extent" a substance is used in medicinal products; an active such as an alcohol or a quaternary ammonium compound supplied for cleaning or biocidal uses keeps its REACH registration, SDS and CLP duties for those uses (Source: [[REACH – Reg. (EC) 19072006 - summary]], Art. 2(5), PDF p. 49; interpretation).
+4. **The BPR carve-back keeps borderline products from falling between regimes.** The BPR excludes products within 2001/83/EC "unless used for purposes not covered there" (Source: [[Biocidal Products Reg. 528 2012 - summary]], Art. 2(2), PDF p. 8); a disinfectant with both a medicinal and a surface-disinfection purpose can therefore need both an authorisation under medicines law and BPR authorisation for the other use (interpretation).
+5. **Medical devices use "principal mode of action".** The MDR test - pharmacological action points to 2001/83/EC, physical action to the MDR - is the clearest delimitation rule in the raw data (Source: [[Medical Devices Reg. 2017 745 - summary]], Art. 1(6)(b), PDF p. 14); disinfectants specifically for devices are devices (Rule 16; see [[Medical Devices Regulation (EU) 2017-745]]).
+6. **CLP returns at end of life.** CLP does not label the finished medicine, but the UWWTD defines micropollutants by CLP hazard criteria and bases EPR contributions on hazardousness, so API hazard classification drives pharmaceutical EPR fees (Source: [[Urban Wastewater Treatment Directive (recast) 2024 3019 - summary]], Art. 2(17), 9(3)(c), PDF p. 16, 26; interpretation).
+7. **Mirror rules against confusion.** CLP Art. 35(2) stops hazardous consumer mixtures from looking like medicinal products; 2001/83/EC Art. 90(g) stops medicine adverts suggesting a consumer or cosmetic product (Source: [[CLP – Reg. (EC) 12722008 - summary]], Art. 35, PDF p. 20; [[Medicinal Products Directive 2001 83 - summary]], Art. 90(g), PDF p. 27).
+8. **Environmental information is already in the dossier.** Art. 8(3)(g) asks for disposal precautions and "potential risks ... for the environment" (Source: [[Medicinal Products Directive 2001 83 - summary]], Art. 8(3)(g), PDF p. 8) - the data base on which UWWTD PRO reporting (quantities, hazardousness, biodegradability) can build (interpretation).
+
+## EU Ecolabel relationship
+1. **Can this industry use the EU Ecolabel? No.** No EU Ecolabel product group in the raw data covers medicinal products.
+2. No criteria table applies.
+3. Indirect links *(interpretation)*: the AHP Decision states that "in line with Regulation (EC) No 66/2010, the EU Ecolabel shall not be awarded to any type of medical device" (Source: [[EU Ecolabel criteria for absorbent hygiene products and for reusable menstrual cups - summary]], recital (7), PDF p. 2); animal care products "shall not cover products that are specifically marketed for disinfecting or anti-bacterial use" (Source: [[EU Ecolabel criteria for cosmetic products and animal care products - summary]], Art. 2, PDF p. 2); hard surface cleaners may not claim an antimicrobial or disinfecting effect (Source: [[EU Ecolabel criteria for hard surface cleaning products - summary]], Crit. 4(e)). Products with health or disinfection claims - the ones closest to medicines - are thus kept outside the EU Ecolabel; whether the EU Ecolabel Regulation itself excludes medicinal products cannot be checked (Regulation (EC) No 66/2010 is not in the raw data).
+4. Ecolabelled cleaning products used in pharmaceutical plants or hospitals remain cleaning products; the EU Ecolabel does not change their status under 2001/83/EC.
+5. Links: [[EU Ecolabel - comparison across industries]] · [[EU Ecolabel - start here]].
+
+## Gaps, overlaps and frictions
+- **Outdated raw text:** later amendments (e.g. the borderline paragraph Art. 2(2) cited by MDR Art. 4(1)) are missing (Source: [[Medical Devices Reg. 2017 745 - summary]], Art. 4(1), PDF p. 20); the 2001 Directive also cites Regulation (EEC) No 2309/93 for the centralised procedure, not in the raw data.
+- **No antiseptic or hand-disinfectant rule** in 2001/83/EC; the boundary to BPR PT 1 and to cosmetics is set only by definitions and exclusion clauses.
+- **Dual-use disinfectants** (skin and surfaces, or medicinal and device use) may need parallel authorisations; no coordination procedure appears in the raw texts other than MDR Art. 4 consultation of EMA, ECHA and EFSA.
+- **UWWTD EPR exemption criteria** (< 1 t/year, rapidly biodegradable) await an implementing act due by 31 December 2027 (Source: [[Urban Wastewater Treatment Directive (recast) 2024 3019 - summary]], Art. 9(2), 9(5), PDF p. 26-27).
+
+## What to check when a core law changes
+
+| Core-law change | Check for medicinal products |
+|---|---|
+| New CLP harmonised classification of an API or excipient | No effect on the finished medicine's label; effect on UWWTD EPR hazardousness and on the same substance in non-medicinal uses |
+| REACH restriction or SVHC listing | Whether the restriction exempts medicinal-product use; other uses of the same substance remain affected |
+| BPR approval or non-approval of a PT 1 active | Products moving between BPR and medicines law; claim review |
+| GPSR or market-surveillance changes | None for medicines (excluded) |
+| UWWTD implementing acts (exemption criteria, PRO rules) | EPR exposure of pharmaceutical customers; data requests to suppliers |
+| Amendment of 2001/83/EC or successor pharmaceutical legislation | Definition, borderline rules and procedures on this page (raw text is the 2001 original) |
+
+## Related pages
+[[Medicinal products - start here]] · [[Medicinal products - deadlines and action checklist]] · [[Medicinal Products Directive 2001-83-EC]] · [[Core horizontal legislation - how the core laws fit together]] · [[Industries - alignment matrix with core horizontal legislation]]

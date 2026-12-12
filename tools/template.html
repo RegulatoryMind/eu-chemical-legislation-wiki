@@ -1,0 +1,136 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EU Chemical Legislations Wiki</title>
+<style>
+:root{--bg:#fff;--fg:#1f2933;--mut:#6b7785;--side:#f4f6f8;--acc:#0a5ea8;--bd:#d9dee3}
+*{box-sizing:border-box}body{margin:0;font:15px/1.6 Segoe UI,Arial,sans-serif;color:var(--fg);background:var(--bg);display:flex;height:100vh}
+#side{width:340px;min-width:260px;background:var(--side);border-right:1px solid var(--bd);display:flex;flex-direction:column}
+#side h1{font-size:16px;margin:0;padding:14px 14px 4px}#side h1 a{color:var(--acc);text-decoration:none}
+#q{margin:8px 14px;padding:8px;border:1px solid var(--bd);border-radius:6px;font-size:14px}
+#nav{overflow:auto;padding:4px 8px 20px;flex:1}
+details{margin:2px 0}summary{cursor:pointer;font-weight:600;padding:3px 4px}details details{margin-left:10px}
+#nav a{display:block;padding:2px 6px 2px 14px;color:var(--fg);text-decoration:none;font-size:13px;border-radius:4px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#nav a:hover,#nav a.on{background:#dbe8f5;color:var(--acc)}
+#main{flex:1;overflow:auto;padding:24px 40px 80px}#c{max-width:900px;margin:auto}
+h1,h2,h3,h4{line-height:1.3}h1{border-bottom:1px solid var(--bd);padding-bottom:6px}
+a{color:var(--acc)}a.miss{color:#a33;text-decoration:underline dotted}
+table{border-collapse:collapse;margin:12px 0;display:block;overflow:auto}th,td{border:1px solid var(--bd);padding:5px 9px;vertical-align:top}th{background:var(--side)}
+blockquote{border-left:4px solid var(--bd);margin:10px 0;padding:2px 14px;color:#444;background:#fafbfc}
+code{background:#eef1f4;padding:1px 4px;border-radius:3px}pre{background:#eef1f4;padding:10px;overflow:auto}pre code{background:none}
+.meta{background:var(--side);border:1px solid var(--bd);border-radius:6px;padding:8px 12px;margin:10px 0;font-size:13px;color:var(--mut)}
+.meta b{color:var(--fg)}.crumb{color:var(--mut);font-size:13px}.hit{padding:8px 0;border-bottom:1px solid var(--bd)}.hit small{color:var(--mut);display:block}
+.back{display:none}#menu{display:none}
+@media(max-width:800px){body{display:block}#side{width:100%;height:45vh}#main{height:55vh;padding:14px}}
+@media print{#side{display:none}#main{overflow:visible}}
+.intro .lead{font-size:17px;color:#33414e}.intro h2{margin-top:22px;border-bottom:1px solid var(--bd);padding-bottom:3px}.intro li{margin:6px 0}.src{font-size:12px;color:#8a96a3}.src a{color:#7d97b3}blockquote.kt{border-left:4px solid var(--acc);background:#eef5fc;color:var(--fg);padding:6px 16px}blockquote.kt>p:first-child{margin:6px 0 2px;font-size:16px;color:var(--acc)}summary.pin{color:var(--acc)}#nav a.pin{font-weight:600;color:var(--acc)}.note{background:#fff8e1;border:1px solid #f0d98a;border-radius:6px;padding:10px 14px;margin:18px 0;font-size:14px}a.raw{color:#5b6b7c;text-decoration:underline dotted}.fc{border:1px solid var(--bd);border-radius:6px;margin:12px 0;background:#fbfcfd}.fcl{font-size:12px;color:var(--mut);padding:4px 10px;border-bottom:1px solid var(--bd)}.fc pre{margin:0;background:none;white-space:pre-wrap}.fc pre[data-processed]{text-align:center}.eq{font-family:Cambria Math,Consolas,monospace;background:#f3f6fa;border-left:3px solid #9bb7d4;padding:8px 12px;margin:10px 0;white-space:pre-wrap;overflow:auto}
+@media print{.fc,.eq,table{break-inside:avoid}}</style>
+</head><body>
+<div id="side"><h1><a href="#">EU Chemical Legislations Wiki</a></h1><input id="q" placeholder="Search all pages…" autocomplete="off"><div id="nav"></div></div>
+<div id="main"><div id="c"></div></div>
+<script>
+const P=/*__PAGES__*/[];
+const RAW=/*__RAW__*/{};
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const norm=s=>s.trim().toLowerCase();
+const byName={};P.forEach((p,i)=>{p.i=i;byName[norm(p.n)]=i;p.t=(p.fm.title||p.n)});
+const FN={};
+function link(t){let [tg,al]=t.split('|');tg=tg.split('#')[0].trim();al=(al||tg).trim();
+ let k=norm(tg.replace(/^.*\//,'').replace(/\.md$/,''));if(k in byName)return `<a href="#p${byName[k]}">${al}</a>`;if(k in RAW)return `<a class="raw" href="${RAW[k]}" target="_blank" rel="noopener" title="Open the legal text (Markdown)">${al} &#8599;</a>`;return `<span class="miss" title="Page not in wiki">${al}</span>`}
+function srcmark(s){let o='',k=0;while(true){const j=s.indexOf('(Source:',k);if(j<0){o+=s.slice(k);break}let d=0,e=j;for(;e<s.length;e++){if(s[e]=='(')d++;else if(s[e]==')'){d--;if(!d)break}}if(e>=s.length){o+=s.slice(k);break}o+=s.slice(k,j)+'\u0001'+s.slice(j,e+1)+'\u0002';k=e+1}return o}
+function inl(s){s=srcmark(s);const codes=[];s=s.replace(/`([^`]+)`/g,(m,c)=>{codes.push(c);return '\u0000'+(codes.length-1)+'\u0000'});
+ s=esc(s);
+ s=s.replace(/!\[\[([^\]]+)\]\]/g,'<i>[$1]</i>');
+ s=s.replace(/\[\[([^\]]+)\]\]/g,(m,t)=>link(t.replace(/&amp;/g,'&')));
+ s=s.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g,(m,t,u)=>/^(https?:|mailto:)/.test(u)?`<a href="${u}" target="_blank" rel="noopener">${t}</a>`:t);
+ s=s.replace(/(^|[\s(])(https?:\/\/[^\s<)]+)/g,'$1<a href="$2" target="_blank" rel="noopener">$2</a>');
+ s=s.replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>').replace(/(^|[^*\w])\*([^*\n]+)\*(?!\w)/g,'$1<i>$2</i>').replace(/~~([^~]+)~~/g,'<s>$1</s>').replace(/==([^=]+)==/g,'<mark>$1</mark>');
+ return s.replace(/\u0000(\d+)\u0000/g,(m,i)=>'<code>'+esc(codes[i])+'</code>').replace(/\u0001/g,'<span class="src">').replace(/\u0002/g,'</span>')}
+function md(src){const L=src.replace(/\r/g,'').split('\n');let o=[],i=0;
+ const isTbl=l=>/^\s*\|.*\|\s*$/.test(l);
+ function list(ind){let tag=/^\s*\d+[.)]/.test(L[i])?'ol':'ul';let h=`<${tag}>`;
+  while(i<L.length){const m=L[i].match(/^(\s*)([-*+]|\d+[.)])\s+(.*)$/);if(!m)break;const d=m[1].replace(/\t/g,'    ').length;if(d<ind)break;if(d>ind){h+=list(d);continue}
+   let t=m[3];i++;let cb='';const cm=t.match(/^\[( |x)\]\s+(.*)/i);if(cm){cb=cm[1]==' '?'☐ ':'☑ ';t=cm[2]}
+   h+='<li>'+cb+inl(t);
+   while(i<L.length&&L[i].trim()&&!/^(\s*)([-*+]|\d+[.)])\s+/.test(L[i])&&/^\s{2,}/.test(L[i])){h+=' '+inl(L[i].trim());i++}
+   if(i<L.length){const n=L[i].match(/^(\s*)([-*+]|\d+[.)])\s+/);if(n&&n[1].replace(/\t/g,'    ').length>d){h+=list(n[1].replace(/\t/g,'    ').length)}}
+   h+='</li>'}
+  return h+`</${tag}>`}
+ while(i<L.length){const l=L[i];
+  if(/^```/.test(l)){const lang=l.replace(/^```/,'').trim();let c=[];i++;while(i<L.length&&!/^```/.test(L[i]))c.push(L[i++]);i++;if(lang==='mermaid'){o.push('<div class="fc"><div class="fcl">Flow chart</div><pre class="mermaid">'+esc(c.join('\n'))+'</pre></div>')}else o.push('<pre><code>'+esc(c.join('\n'))+'</code></pre>');continue}
+  if(/^\s*\$\$/.test(l)){let c=[];const one=l.trim().match(/^\$\$(.+)\$\$$/);if(one){o.push('<div class="eq">'+esc(one[1])+'</div>');i++;continue}i++;while(i<L.length&&!/^\s*\$\$/.test(L[i]))c.push(L[i++]);i++;o.push('<div class="eq" title="Equation (LaTeX)">'+esc(c.join('\n'))+'</div>');continue}
+  let m=l.match(/^(#{1,6})\s+(.*?)\s*#*$/);if(m){const n=m[1].length;o.push(`<h${n}>${inl(m[2])}</h${n}>`);i++;continue}
+  if(/^\s*([-*_])\s*\1\s*\1[\s\-*_]*$/.test(l)){o.push('<hr>');i++;continue}
+  if(isTbl(l)&&i+1<L.length&&/^\s*\|[\s:|-]+\|\s*$/.test(L[i+1])){const row=r=>r.trim().replace(/^\||\|$/g,'').split(/(?<!\\)\|/).map(c=>c.trim().replace(/\\\|/g,'|'));
+   const hd=row(l);i+=2;let h='<table><thead><tr>'+hd.map(c=>'<th>'+inl(c)+'</th>').join('')+'</tr></thead><tbody>';
+   while(i<L.length&&isTbl(L[i])){h+='<tr>'+row(L[i]).map(c=>'<td>'+inl(c)+'</td>').join('')+'</tr>';i++}o.push(h+'</tbody></table>');continue}
+  if(/^>/.test(l)){let q=[];while(i<L.length&&/^>/.test(L[i]))q.push(L[i++].replace(/^>\s?/,''));
+   let t=q.join('\n');const cm=t.match(/^\[!(\w+)\][+-]?\s*(.*)\n?/);if(cm){t='**'+(cm[2]||cm[1])+'**\n'+t.slice(cm[0].length)}o.push((/^\*\*Key takeaways( for us)?\*\*/.test(t)?'<blockquote class="kt">':'<blockquote>')+md(t)+'</blockquote>');continue}
+  if(/^(\s*)([-*+]|\d+[.)])\s+/.test(l)){o.push(list(l.match(/^(\s*)/)[1].replace(/\t/g,'    ').length));continue}
+  if(!l.trim()){i++;continue}
+  let p=[];while(i<L.length&&L[i].trim()&&!/^(#{1,6}\s|```|>|\s*\$\$|\s*([-*+]|\d+[.)])\s+)/.test(L[i])&&!(isTbl(L[i])&&i+1<L.length&&/^\s*\|[\s:|-]+\|\s*$/.test(L[i+1])))p.push(L[i++]);
+  o.push('<p>'+p.map(inl).join('<br>')+'</p>')}
+ return o.join('\n')}
+const c=document.getElementById('c'),nav=document.getElementById('nav'),main=document.getElementById('main');
+
+const order=['','analyses','legislation','concepts','entities','sources','Core horizontal legislation','Core horizontal','EU Ecolabel (voluntary)','Industries','EU Ecolabel','Detergents and cleaning products','Cosmetics and personal care','Food contact materials','Packaging','Food chain hygiene and residues','Drinking water and water treatment','Agrochemicals and fertilisers','Paints, coatings and solvents','Electrical and electronic equipment','Automotive and mobile air-conditioning','Construction products','Medical devices','Medicinal products','Toys','Textiles','Pulp, paper and board','Chemical core horizontal law','Chemical industries law'];
+function tree(){const root={k:{},p:[]};P.forEach(p=>{let n=root;if(p.f){p.f.split('/').forEach(s=>{n=n.k[s]||(n.k[s]={k:{},p:[]})})}n.p.push(p)});
+ function r(n,name,d){let h='';n.p.slice().sort((a,b)=>(a.pin||9)-(b.pin||9)).filter(p=>!(p.f===''&&['log','open-questions','overview'].includes(norm(p.n)))).forEach(p=>h+=`<a href="#p${p.i}" id="n${p.i}"${/ - (start here|overview of (EU )?decision-making bodies)/i.test(p.t||p.n)?' class="pin"':''} title="${esc(p.t)}">${esc(p.t.replace(/ - summary$/,''))}</a>`);
+  Object.keys(n.k).sort((a,b)=>(order.indexOf(a)<0?9:order.indexOf(a))-(order.indexOf(b)<0?9:order.indexOf(b))||a.localeCompare(b)).forEach(k=>{const cnt=count(n.k[k]);h+=`<details data-f="${esc(k)}"><summary>${esc(k)} <small>(${cnt})</small></summary>${r(n.k[k],k,d+1)}</details>`});return h}
+ const count=n=>n.p.length+Object.values(n.k).reduce((s,x)=>s+count(x),0);
+ nav.innerHTML=r(root,'',0)}
+tree();
+
+const L=(n,t)=>{const k=byName[norm(n)];return k===undefined?(t||n):`<a href="#p${k}">${t||n}</a>`};
+function introHtml(){const cnt=f=>P.filter(p=>p.f===f||p.f.startsWith(f+'/')).length;
+ const inds=[...new Set(P.filter(p=>p.f.startsWith('analyses/Industries/')).map(p=>p.f.split('/')[2]))].sort((a,b)=>order.indexOf(a)-order.indexOf(b));
+ const indLinks=inds.map(x=>L(x+' - start here',x)).join(' · ');
+ return `<div class="intro">
+<div class="alert" role="alert" style="background:#fff4e5;border:1px solid #f0b45a;border-left:6px solid #e08a00;border-radius:6px;padding:12px 16px;margin:0 0 18px;color:#5a3b00;line-height:1.5"><b>&#9888; Please read: how this wiki was built</b><br>This wiki is compiled with an AI assistant from <b>official EU legal acts</b> (EUR-Lex texts, some consolidated) that were converted automatically from PDF to Markdown. Some files hold only part of the acts named in their file name, some tables were transcribed poorly, and a few acts are very recent or not yet published in the Official Journal, so pages may be <b>incomplete, out of date or contradictory</b>. It is a research aid, not legal advice: always check the official text on EUR-Lex before relying on an obligation, limit value or date for a product, label, safety data sheet or dossier.</div>
+<h1>EU Chemical Legislations Wiki</h1>
+<p class="lead">An internal, searchable knowledge base on EU chemical legislation in two layers: the <b>core horizontal laws</b> that apply to every chemical (mandatory: REACH, CLP, BPR, POPs, PIC, worker protection, waste and others; voluntary: the <b>EU Ecolabel</b>), and the <b>sector laws of each industry</b> that build on them.</p>
+<div class="note" style="background:#eef5fc;border-color:#b9d3ee"><b>Start here:</b> ${L('overview','Overview of the whole domain')} · ${L('Core horizontal legislation - start here','Core horizontal legislation')} · ${L('Industries - start here','Industries')} · ${L('Industries - alignment matrix with core horizontal legislation','Alignment matrix')} · ${L('EU Ecolabel - start here','EU Ecolabel (voluntary core part)')} · ${L('Acronyms and glossary','Acronyms and glossary')}</div>
+<div class="note" style="background:#f6f8fa;border-color:#d9dee3"><b>Industries:</b> ${indLinks}</div>
+<h2>What is in it</h2>
+<ul>
+<li><b>Analyses (${cnt('analyses')} pages)</b> in two groups: <b>Core horizontal legislation</b> (mandatory laws with topic analyses for REACH, CLP, the BPR, worker protection, trade controls and waste, plus the voluntary <b>EU Ecolabel</b> pages with one comparison across industries) and <b>Industries</b> (one folder per industry, each with a <b>start here</b> page with the major requirements at a glance, an <b>alignment with core horizontal legislation</b> page and a <b>deadlines and action checklist</b>). Every analysis opens with a <b>Key takeaways</b> box; start pages and decision-making overviews are shown first and in blue in the sidebar.</li>
+<li><b>Legislation (${cnt('legislation')} pages)</b> – one page per act, grouped as Core horizontal (with the voluntary sub-group EU Ecolabel (voluntary)) and Industries.</li>
+<li><b>Concepts (${cnt('concepts')} pages)</b> and <b>Entities (${cnt('entities')} pages)</b> – cross-cutting topics (SVHC, safety data sheets, hazardous waste, migration limits, ...) and bodies (ECHA, the Commission, EFSA, SCCS, ...).</li>
+<li><b>Source summaries (${cnt('sources')} pages)</b> – one summary per raw legal text, with links (&#8599;) to the full Markdown transcription of the legal text.</li>
+</ul>
+<h2>How to use it</h2>
+<ul>
+<li>Use the <b>search box</b> (top left) for an act number, substance, hazard statement, article or abbreviation. Results are ranked by title match first.</li>
+<li>For a product question, open the industry's <b>start here</b> page, then its <b>alignment</b> page to see which core law applies underneath; open the cited <b>source summary</b> or raw text (links marked &#8599;) for the exact wording and PDF page.</li>
+<li>Click any link to jump to the related page; use <b>← Back</b> (or Alt+Left) to return. The "Linked from" list at the bottom of each page shows where else a topic is discussed.</li>
+</ul>
+<div class="note"><b>Please note:</b> pages are condensed summaries; they are not the official legal texts. Content is internal and not for public distribution.</div>
+</div>
+<h2>Full catalogue</h2>`}
+
+let cur=-1;function show(i){cur=i;const p=P[i];document.title=p.t+' – EU Chemical Legislations Wiki';
+ let meta='';const ks=Object.keys(p.fm).filter(k=>p.fm[k]&&p.fm[k]!='[]'&&k!='title');
+ if(ks.length)meta='<div class="meta">'+ks.map(k=>{let v=p.fm[k];if(v.startsWith('[[')){v=inl(v)}else if(v.startsWith('[')){v=v.replace(/^\[|\]$/g,'').split(/",\s*"/).map(x=>x.replace(/^"|"$/g,'')).map(x=>x.includes('[[')?inl(x):esc(x)).join(' · ')}else v=inl(v);return `<b>${esc(k)}:</b> ${v}`}).join(' &nbsp;|&nbsp; ')+'</div>';
+ let b=p.b,isHome=(p.f===''&&norm(p.n)==='index');
+ if(isHome){b=b.replace(/^#\s.*\n/m,'').split('\n').filter(l=>!/^>/.test(l)).join('\n').replace(/^## Overview\n[\s\S]*?(?=^## )/m,'');}
+ if(!isHome&&!/^#\s/.test(b))b='# '+p.t+'\n\n'+b;
+ c.innerHTML=`<div class="crumb">${hist.length?'<a href="#" id="bk">← Back</a> · ':''}${esc(p.f||'wiki')}</div>`+(isHome?introHtml():'')+md(b);
+ // backlinks
+ const me=norm(p.n),bl=P.filter(x=>x!==p&&x.b.toLowerCase().includes('[['+me)&&new RegExp('\\[\\['+me.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'(\\||\\]|#)','i').test(x.b));
+ if(bl.length)c.innerHTML+='<h3>Linked from ('+bl.length+')</h3><ul>'+bl.slice(0,80).map(x=>`<li><a href="#p${x.i}">${esc(x.t)}</a></li>`).join('')+(bl.length>80?'<li>…</li>':'')+'</ul>';
+ document.querySelectorAll('#nav a.on').forEach(a=>a.classList.remove('on'));const a=document.getElementById('n'+i);
+ if(a){a.classList.add('on');let d=a.parentElement;while(d&&d!==nav){if(d.tagName=='DETAILS')d.open=true;d=d.parentElement}a.scrollIntoView({block:'nearest'})}
+ main.scrollTop=0}
+function home(){const i=byName['index'];if(i!==undefined)show(i);else c.innerHTML='<h1>Wiki</h1>'}
+function route(){const h=location.hash;const m=h.match(/^#p(\d+)$/);if(m&&P[m[1]])show(+m[1]);else home()}
+addEventListener('hashchange',route);
+const hist=[];
+document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;const h=a.getAttribute('href');e.preventDefault();
+ if(h==='#'||h===''){hist.length=0;home();return}const m=h.match(/^#p(\d+)$/);if(m&&P[m[1]]){if(cur>=0)hist.push(cur);show(+m[1]);try{history.replaceState(null,'',h)}catch(x){}}});
+document.addEventListener('keydown',e=>{if(e.altKey&&e.key==='ArrowLeft'&&hist.length){e.preventDefault();show(hist.pop())}});
+route();
+let tm;document.getElementById('q').addEventListener('input',e=>{clearTimeout(tm);tm=setTimeout(()=>{const q=e.target.value.trim().toLowerCase();if(!q){route();return}
+ const w=q.split(/\s+/);let res=[];P.forEach(p=>{const t=p.t.toLowerCase(),b=p.b.toLowerCase();if(!w.every(x=>t.includes(x)||b.includes(x)))return;
+  let s=w.reduce((a,x)=>a+(t.includes(x)?10:0)+Math.min(5,b.split(x).length-1),0);const k=b.indexOf(w[0]);res.push([s,p,k])});
+ res.sort((a,b)=>b[0]-a[0]);c.innerHTML=`<h1>Search: ${esc(q)}</h1><p>${res.length} page(s)</p>`+res.slice(0,100).map(([s,p,k])=>`<div class="hit"><a href="#p${p.i}" onclick="document.getElementById('q').value=''">${esc(p.t)}</a><small>${esc(p.f)}</small>${k>=0?esc(p.b.slice(Math.max(0,k-80),k+160).replace(/\n/g,' ')):''}</div>`).join('')},200)});
+document.addEventListener('click',e=>{if(e.target.id==='bk'){e.preventDefault();e.stopPropagation();if(hist.length)show(hist.pop())}},true);
+</script>
+</body></html>
