@@ -40,7 +40,7 @@ A compounding knowledge base on EU chemical legislation. Every new source makes 
   - *voluntary part*: the **EU Ecolabel** (Regulation (EC) No 66/2010 and the criteria Decisions per product group).
 - **Industry (sector) legislation** – 16 industries, each with sector laws that build on, replace, exclude or tighten the core laws.
 
-The wiki is built from official EU legal texts converted from PDF to Markdown, using the **"LLM Wiki" pattern**: the maintainer adds raw sources; the assistant writes and maintains an interlinked Markdown wiki. **It is a research aid, not legal advice.** Critical points are confirmed on EUR-Lex.
+The wiki is built from official EU legal texts converted from PDF to Markdown, using the **[LLM Wiki pattern](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f)** by Andrej Karpathy: the maintainer adds raw sources; the assistant writes and maintains an interlinked Markdown wiki. **It is a research aid, not legal advice.** Critical points are confirmed on EUR-Lex.
 
 ## 2. Repository layout
 

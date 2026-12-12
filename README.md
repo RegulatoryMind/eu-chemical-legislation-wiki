@@ -126,7 +126,7 @@ Every analysis page opens with a **Key takeaways** box, then cites every fact:
 
 ## 3. Build and grow your own wiki with AI
 
-The wiki follows the **"LLM Wiki" pattern**: you collect the raw sources, an AI assistant writes and maintains an interlinked Markdown wiki, and strict rules (citations, open questions, no guessing) keep it honest.
+The wiki follows the **[LLM Wiki pattern](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f)** described by **Andrej Karpathy**: you collect the raw sources, an AI assistant writes and maintains an interlinked Markdown wiki, and strict rules (citations, open questions, no guessing) keep it honest.
 
 ```mermaid
 flowchart LR
@@ -176,6 +176,11 @@ eu-chemical-legislation-wiki/
 - **Research aid, not legal advice.** Texts were converted automatically from PDF and the wiki was written with an AI assistant under strict citation rules. Always check the authentic text on [EUR-Lex](https://eur-lex.europa.eu/) before relying on an obligation, limit value or date.
 - **Status date:** December 2026. Several acts are recent; some legal texts are original, non-consolidated versions.
 - **Known gaps are documented, not hidden:** 447 numbered items in [`wiki/open-questions.md`](wiki/open-questions.md) list partial files, duplicates, garbled tables and points to verify.
+
+## Acknowledgements
+
+- **[LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f)** by **Andrej Karpathy** – the idea this project is built on: immutable raw sources, an LLM-maintained Markdown wiki, a schema file (`AGENTS.md`), and the ingest / query / lint operations with `index.md` and `log.md`. This repository applies that pattern to EU chemical legislation and adds legal citations (article + PDF page), an open-questions register, the industry alignment structure and parallel AI writers.
+- **[EUR-Lex](https://eur-lex.europa.eu/)** – the official source of every legal text.
 
 ## Contributing
 

@@ -6,7 +6,7 @@
 
 ## Shared brief: EU Chemical Legislation Wiki – ingest <#N>, <YYYY-MM-DD>
 
-You are **writer `<ID>`**, one of several parallel writers building an Obsidian-style Markdown wiki ("LLM Wiki" pattern) on EU chemical legislation. Readers are regulatory and product experts who need to understand quickly what each law requires and how industry (sector) laws build on the core horizontal chemical laws (REACH, CLP, BPR, POPs, PIC, worker protection, waste …). The wiki is a research aid, not legal advice.
+You are **writer `<ID>`**, one of several parallel writers building an Obsidian-style Markdown wiki (Andrej Karpathy's "LLM Wiki" pattern: https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f) on EU chemical legislation. Readers are regulatory and product experts who need to understand quickly what each law requires and how industry (sector) laws build on the core horizontal chemical laws (REACH, CLP, BPR, POPs, PIC, worker protection, waste …). The wiki is a research aid, not legal advice.
 
 Today is <YYYY-MM-DD>. **Never rely on memory for content:** write only what the legal text says, with exact article numbers, values and dates. Anything uncertain or inferred goes to your contribution file as an open question.
 

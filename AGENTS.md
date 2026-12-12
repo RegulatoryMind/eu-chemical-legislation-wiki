@@ -1,6 +1,6 @@
 # AGENTS.md – schema of the EU Chemical Legislation Wiki
 
-Instructions for AI assistants working in this repository. The full operating guide is [`workflows/01-workflows-and-rules.md`](workflows/01-workflows-and-rules.md); keep this file consistent with it.
+Instructions for AI assistants working in this repository. The repository follows Andrej Karpathy's [LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f) pattern: immutable raw sources, an LLM-maintained wiki and this schema file. The full operating guide is [`workflows/01-workflows-and-rules.md`](workflows/01-workflows-and-rules.md); keep this file consistent with it.
 
 ## Layers
 1. `legal-texts/` – **immutable** Markdown transcriptions of EU legal texts, in `core-horizontal/` and `industries/` (EU Ecolabel criteria files are in `industries/`), each with `images/<slug>/`. Files carry `<!-- page N -->` markers (N = PDF page). Never edit, rename, move or delete.
