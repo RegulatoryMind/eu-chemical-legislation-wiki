@@ -15,7 +15,7 @@ Built for regulatory affairs experts, product stewards, formulators and anyone b
 ![Broken links](https://img.shields.io/badge/broken_links-0-brightgreen)
 ![Format](https://img.shields.io/badge/format-Markdown_%7C_Obsidian-black)
 
-[**Get the legal texts**](#1-download-the-legal-texts-for-your-ai-project) · [**Use the wiki**](#2-use-the-wiki-and-its-analyses) · [**Build your own**](#3-build-and-grow-your-own-wiki-with-ai) · [**See it live**](https://legislationwiki.com/)
+[**Get the legal texts**](#1-download-the-legal-texts-for-your-ai-project) · [**Use the wiki**](#2-use-the-wiki-and-its-analyses) · [**Build your own**](#3-build-and-grow-your-own-wiki-with-ai) · [**See it live**](https://legislationwiki.com/) · [**US edition**](https://github.com/RegulatoryMind/us-chemical-legislation-wiki)
 
 </div>
 
@@ -34,6 +34,8 @@ This repository gives you three things, free to reuse:
 | ⚙️ | **[`workflows/`](workflows/) + [`tools/`](tools/)** – the exact method used to build and maintain the wiki with an AI assistant, ready to copy | Experts who want to build the same thing for their own sector or country |
 
 🌐 **See the finished result online at [legislationwiki.com](https://legislationwiki.com/)** – the same knowledge base published as a searchable website.
+
+🇺🇸 **Sister repository:** [US Chemical Legislation Wiki](https://github.com/RegulatoryMind/us-chemical-legislation-wiki) – 190 US federal texts (TSCA, OSHA HazCom, FIFRA, EPCRA, RCRA, Clean Air/Water Acts, SDWA …) with the same structure, also online at [legislationwiki.com/us](https://legislationwiki.com/us/chemicals/).
 
 ---
 
@@ -148,7 +150,7 @@ Everything you need is in [`workflows/`](workflows/):
 | [AGENTS.md](AGENTS.md) | Short schema that AI coding assistants read automatically |
 | [tools/](tools/) | `build_html.py` (offline HTML edition) and `check_wiki.py` (link and quality checks) |
 
-**Typical uses:** add a new regulation as soon as it is published · add your own sector · rewrite the "Key takeaways" from your company's point of view · start a wiki for UK, US or another jurisdiction with the same method.
+**Typical uses:** add a new regulation as soon as it is published · add your own sector · rewrite the "Key takeaways" from your company's point of view · start a wiki for another jurisdiction with the same method – the [US edition](https://github.com/RegulatoryMind/us-chemical-legislation-wiki) was built exactly this way.
 
 ---
 
